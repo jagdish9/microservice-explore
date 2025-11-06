@@ -11,6 +11,8 @@
     <modules>
         <module>deep-explore</module>
         <module>intense-explore</module>
+        <module>legislate-service</module>
+        <module>record-service</module>
     </modules>
 
     <properties>
